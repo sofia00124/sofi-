@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Curriculum — Sofia Pacini</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fff7b2;
+      --card:#fff5a8;
+      --accent:#ffb300;
+      --accent-strong:#cc7a00;
+      --muted:#5b4636;
+      --glass: rgba(255,255,255,0.6);
+      --shadow: 0 10px 30px rgba(29,29,29,0.12);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Poppins,system-ui,Segoe UI,Arial; background:linear-gradient(135deg,var(--bg),#fff6a1);color:#2b2420}
+    .wrap{max-width:1100px;margin:40px auto;padding:28px}
+    .card{display:grid;grid-template-columns:320px 1fr;gap:28px;padding:28px;border-radius:16px;background:linear-gradient(180deg,var(--card),#fff9c9);box-shadow:var(--shadow);align-items:start}
+
+    /* SIDEBAR */
+    .sidebar{padding:18px;background:linear-gradient(180deg,rgba(255,255,255,0.6),var(--glass));border-radius:12px;border:1px solid rgba(0,0,0,0.04)}
+    .photo{width:100%;height:220px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-strong));display:flex;align-items:center;justify-content:center;color:#3a2b1f;font-weight:700;font-size:1.1rem}
+    h1{margin:14px 0 6px 0;font-size:1.6rem;color:var(--accent-strong)}
+    .tag{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(0,0,0,0.03);color:var(--muted);font-weight:600;font-size:0.85rem}
+    .meta{color:var(--muted);margin-top:10px;font-size:0.95rem}
+    .contacts{margin-top:18px}
+    .contacts p{margin:6px 0;font-size:0.95rem}
+    .btn-download{display:inline-block;margin-top:12px;padding:10px 14px;background:var(--accent-strong);color:#fff;border-radius:10px;text-decoration:none;font-weight:600}
+
+    /* MAIN */
+    .main{padding:6px 6px 0 6px}
+    .section{margin-bottom:18px;padding-bottom:8px;border-bottom:1px dashed rgba(0,0,0,0.04)}
+    .section h2{margin:0 0 8px 0;font-size:1.05rem;color:#6a4f3f}
+    p,li{color:#2b2420;line-height:1.5}
+    ul{padding-left:1.2rem;margin:6px 0}
+
+    /* skills */
+    .skill{margin:8px 0}
+    .bar{height:10px;background:rgba(0,0,0,0.06);border-radius:999px;overflow:hidden}
+    .bar > span{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent-strong));border-radius:999px}
+
+    /* responsive */
+    @media (max-width:880px){
+      .card{grid-template-columns:1fr;}
+      .photo{height:180px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <aside class="sidebar">
+        <div class="photo">Sofia Pacini
+          <div style="position:absolute;left:14px;top:12px;font-size:0.7rem;opacity:0.9">Foto</div>
+        </div>
+        <h1>Sofia Pacini</h1>
+        <div class="tag">17 anni</div>
+        <div class="meta">Nata a Poggibonsi — Vive a Staggia</div>
+
+        <div class="contacts">
+          <h3 style="margin:14px 0 6px 0;color:#6a4f3f">Contatti</h3>
+          <p>Email: <strong>(inserisci la tua email)</strong></p>
+          <p>Telefono: <em>(opzionale)</em></p>
+          <a class="btn-download" href="#">Scarica PDF</a>
+        </div>
+      </aside>
+
+      <section class="main">
+        <div class="section">
+          <h2>Profilo</h2>
+          <p>Sono Sofia Pacini, ho 17 anni, nata a Poggibonsi e attualmente vivo a Staggia. Motivatissima, curiosa e predisposta all'apprendimento rapido; cerco opportunità per crescere e fare esperienza.</p>
+        </div>
+
+        <div class="section">
+          <h2>Istruzione</h2>
+          <ul>
+            <li><strong>Scuola superiore</strong> — (inserisci il nome della scuola), in corso</li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <h2>Competenze</h2>
+          <div class="skill">Comunicazione</div>
+          <div class="bar"><span style="width:85%"></span></div>
+          <div class="skill">Organizzazione e gestione del tempo</div>
+          <div class="bar"><span style="width:80%"></span></div>
+          <div class="skill">Problem solving</div>
+          <div class="bar"><span style="width:70%"></span></div>
+        </div>
+
+        <div class="section">
+          <h2>Altro</h2>
+          <p>Disponibile per stage, tirocini e collaborazioni. Referenze e portfolio su richiesta.</p>
+        </div>
+
+        <footer style="margin-top:8px;color:var(--muted)">Aggiornato: Febbraio 2026</footer>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
